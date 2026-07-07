@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mister Fix - Reformas e Construções | Sumaré SP</title>
+    <meta name="description" content="Serviços de reformas, construção civil e engenharia em Sumaré, SP. Transformamos espaços com qualidade e profissionalismo.">
+    <meta name="theme-color" content="#D97E3A">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #D97E3A;
+            --dark: #2C2C2C;
+            --light: #F5F5F5;
+            --white: #FFFFFF;
+            --gray: #666666;
+            --border: #E0E0E0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background-color: var(--white);
+        }
+
+        /* Header */
+        header {
+            background: var(--white);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        nav a {
+            margin-left: 2rem;
+            text-decoration: none;
+            color: var(--dark);
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, #C96A2E 100%);
+            color: var(--white);
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: var(--white);
+            color: var(--primary);
+            padding: 0.8rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            color: var(--dark);
+            text-align: center;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .service-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+        }
+
+        .service-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .service-card p {
+            color: var(--gray);
+            font-size: 0.95rem;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: var(--light);
+            padding: 3rem 2rem;
+            border-radius: 8px;
+            text-align: center;
+            margin: 3rem 0;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .contact-item h4 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-item p {
+            color: var(--gray);
+        }
+
+        /* Policies Section */
+        .policies-section {
+            background: var(--white);
+            padding: 3rem 2rem;
+            margin: 3rem 0;
+        }
+
+        .policy-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .policy-content h2 {
+            color: var(--primary);
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .policy-content h3 {
+            color: var(--dark);
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+        }
+
+        .policy-content p {
+            color: var(--gray);
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .policy-content ul {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+            color: var(--gray);
+        }
+
+        .policy-content li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: var(--white);
+            padding: 2rem;
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        .footer-links {
+            margin-bottom: 1rem;
+        }
+
+        .footer-links a {
+            color: var(--primary);
+            text-decoration: none;
+            margin: 0 1rem;
+            transition: opacity 0.3s;
+        }
+
+        .footer-links a:hover {
+            opacity: 0.8;
+        }
+
+        .footer-text {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            nav {
+                display: flex;
+                gap: 1rem;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            nav a {
+                margin-left: 0;
+            }
+
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">🔧 Mister Fix</div>
+            <nav>
+                <a href="#servicos">Serviços</a>
+                <a href="#contato">Contato</a>
+                <a href="#politicas">Políticas</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Transformamos Espaços em Realidades</h1>
+            <p>Serviços profissionais de reformas, construção civil e engenharia em Sumaré, SP</p>
+            <a href="#contato" class="cta-button">Solicitar Orçamento</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicos" class="container">
+        <h2 class="section-title">Nossos Serviços</h2>
+        <div class="services">
+            <div class="service-card">
+                <h3>Reformas Residenciais</h3>
+                <p>Transformamos sua casa em um espaço moderno e funcional com qualidade e atenção aos detalhes.</p>
+            </div>
+            <div class="service-card">
+                <h3>Reformas Comerciais</h3>
+                <p>Soluções completas para espaços comerciais, lojas e escritórios com design profissional.</p>
+            </div>
+            <div class="service-card">
+                <h3>Engenharia e Arquitetura</h3>
+                <p>Projetos de engenharia e arquitetura personalizados para suas necessidades.</p>
+            </div>
+            <div class="service-card">
+                <h3>Instalações Elétricas</h3>
+                <p>Serviços de instalação e manutenção elétrica com segurança e conformidade normativa.</p>
+            </div>
+            <div class="service-card">
+                <h3>Hidráulica e Gás</h3>
+                <p>Instalações hidráulicas, sanitárias e de gás com tecnologia e eficiência.</p>
+            </div>
+            <div class="service-card">
+                <h3>Pintura e Acabamento</h3>
+                <p>Pintura de edifícios, revestimentos e acabamentos em gesso e estuque.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="contact-section container">
+        <h2 class="section-title">Entre em Contato</h2>
+        <div class="contact-info">
+            <div class="contact-item">
+                <h4>📍 Localização</h4>
+                <p>Rua Pernambuco, 167  
+Sumaré, SP 13.177-090</p>
+            </div>
+            <div class="contact-item">
+                <h4>📞 Telefone</h4>
+                <p><a href="tel:+5511999999999" style="color: var(--primary); text-decoration: none;">(11) 99999-9999</a></p>
+            </div>
+            <div class="contact-item">
+                <h4>📧 Email</h4>
+                <p><a href="mailto:contato@misterfix.com.br" style="color: var(--primary); text-decoration: none;">contato@misterfix.com.br</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Policies Section -->
+    <section id="politicas" class="policies-section">
+        <div class="policy-content">
+            <h2>Políticas e Informações Legais</h2>
+
+            <!-- Privacy Policy -->
+            <h2>Política de Privacidade</h2>
+            <h3>1. Introdução</h3>
+            <p>A Mister Fix Reformas e Construções Ltda ("Nós", "Nosso" ou "Empresa") opera o site misterfix.com.br. Esta página informa você sobre nossas políticas quanto à coleta, uso e divulgação de dados pessoais quando você utiliza nosso site e as escolhas que você tem associadas a esses dados.</p>
+
+            <h3>2. Coleta de Dados</h3>
+            <p>Coletamos dados pessoais que você nos fornece voluntariamente, incluindo:</p>
+            <ul>
+                <li>Nome completo</li>
+                <li>Endereço de email</li>
+                <li>Número de telefone</li>
+                <li>Endereço residencial ou comercial</li>
+                <li>Informações sobre seu projeto ou necessidade</li>
+            </ul>
+
+            <h3>3. Uso dos Dados</h3>
+            <p>Utilizamos os dados coletados para:</p>
+            <ul>
+                <li>Responder suas consultas e solicitações</li>
+                <li>Fornecer orçamentos e propostas de serviços</li>
+                <li>Melhorar nossos serviços e site</li>
+                <li>Enviar comunicações relacionadas aos nossos serviços</li>
+                <li>Cumprir obrigações legais e regulatórias</li>
+            </ul>
+
+            <h3>4. Segurança dos Dados</h3>
+            <p>Implementamos medidas de segurança apropriadas para proteger seus dados pessoais contra acesso não autorizado, alteração, divulgação ou destruição. No entanto, nenhum método de transmissão pela Internet é 100% seguro.</p>
+
+            <h3>5. Compartilhamento de Dados</h3>
+            <p>Não compartilhamos seus dados pessoais com terceiros, exceto quando necessário para fornecer nossos serviços ou quando exigido por lei.</p>
+
+            <h3>6. Cookies</h3>
+            <p>Nosso site pode usar cookies para melhorar sua experiência. Você pode configurar seu navegador para recusar cookies, mas isso pode afetar a funcionalidade do site.</p>
+
+            <h3>7. Seus Direitos</h3>
+            <p>Você tem o direito de acessar, corrigir ou solicitar a exclusão de seus dados pessoais. Para exercer esses direitos, entre em contato conosco através do email: contato@misterfix.com.br</p>
+
+            <h3>8. Alterações a Esta Política</h3>
+            <p>Podemos atualizar esta Política de Privacidade periodicamente. Notificaremos você sobre qualquer mudança publicando a nova política nesta página.</p>
+
+            <!-- Terms of Service -->
+            <h2>Termos de Serviço</h2>
+            <h3>1. Aceitação dos Termos</h3>
+            <p>Ao acessar e usar este site, você aceita estar vinculado por estes termos e condições. Se você não concorda com alguma parte destes termos, não use este site.</p>
+
+            <h3>2. Uso Licenciado</h3>
+            <p>É concedida a você uma licença limitada, não exclusiva e revogável para acessar e usar este site para fins pessoais e não comerciais.</p>
+
+            <h3>3. Restrições</h3>
+            <p>Você concorda em não:</p>
+            <ul>
+                <li>Reproduzir, duplicar, copiar ou vender qualquer conteúdo do site</li>
+                <li>Usar o site para fins ilegais ou prejudiciais</li>
+                <li>Tentar obter acesso não autorizado ao site</li>
+                <li>Transmitir vírus ou código malicioso</li>
+                <li>Interferir com o funcionamento do site</li>
+            </ul>
+
+            <h3>4. Isenção de Responsabilidade</h3>
+            <p>Este site é fornecido "como está" sem garantias de qualquer tipo, expressas ou implícitas. A Mister Fix não garante que o site será ininterrupto ou livre de erros.</p>
+
+            <h3>5. Limitação de Responsabilidade</h3>
+            <p>Em nenhum caso a Mister Fix será responsável por danos indiretos, incidentais, especiais, consequentes ou punitivos decorrentes do uso ou impossibilidade de usar o site ou os serviços.</p>
+
+            <h3>6. Links Externos</h3>
+            <p>O site pode conter links para sites de terceiros. Não somos responsáveis pelo conteúdo, precisão ou práticas de privacidade desses sites.</p>
+
+            <h3>7. Modificações dos Termos</h3>
+            <p>Reservamos o direito de modificar estes termos a qualquer momento. Sua continuação no uso do site após tais modificações constitui sua aceitação dos novos termos.</p>
+
+            <!-- Contact Information -->
+            <h2>Informações de Contato</h2>
+            <h3>Para Dúvidas sobre Privacidade e Termos</h3>
+            <p>Se você tiver dúvidas sobre esta Política de Privacidade ou Termos de Serviço, entre em contato conosco:</p>
+            <ul>
+                <li><strong>Email:</strong> contato@misterfix.com.br</li>
+                <li><strong>Telefone:</strong> (11) 99999-9999</li>
+                <li><strong>Endereço:</strong> Rua Pernambuco, 167 - Sumaré, SP 13.177-090</li>
+                <li><strong>CNPJ:</strong> 24.863.062/0001-95</li>
+            </ul>
+
+            <!-- Disclaimer -->
+            <h2>Aviso Legal</h2>
+            <h3>Conteúdo do Site</h3>
+            <p>Todo o conteúdo neste site, incluindo texto, gráficos, logos, imagens e software, é propriedade da Mister Fix ou seus fornecedores de conteúdo e é protegido por leis internacionais de direitos autorais.</p>
+
+            <h3>Precisão das Informações</h3>
+            <p>Embora nos esforcemos para manter as informações precisas e atualizadas, não garantimos a precisão, integridade ou adequação de qualquer informação neste site.</p>
+
+            <h3>Responsabilidade do Usuário</h3>
+            <p>Você é responsável por manter a confidencialidade de qualquer informação de login e por todas as atividades que ocorrem em sua conta.</p>
+
+            <!-- GDPR Compliance -->
+            <h2>Conformidade com GDPR</h2>
+            <p>Para usuários na União Europeia, confirmamos que estamos em conformidade com o Regulamento Geral sobre a Proteção de Dados (GDPR). Você tem direitos específicos sob o GDPR, incluindo:</p>
+            <ul>
+                <li>Direito de acesso aos seus dados pessoais</li>
+                <li>Direito de retificação de dados imprecisos</li>
+                <li>Direito ao esquecimento (exclusão)</li>
+                <li>Direito de restringir o processamento</li>
+                <li>Direito à portabilidade dos dados</li>
+                <li>Direito de se opor ao processamento</li>
+            </ul>
+
+            <!-- Last Updated -->
+            <p style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border); color: var(--gray); font-size: 0.9rem;">
+                <strong>Última atualização:</strong> 7 de julho de 2024
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <a href="#politicas">Política de Privacidade</a>
+            <a href="#politicas">Termos de Serviço</a>
+            <a href="#contato">Contato</a>
+        </div>
+        <p class="footer-text">© 2024 Mister Fix Reformas e Construções. CNPJ: 24.863.062/0001-95. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
